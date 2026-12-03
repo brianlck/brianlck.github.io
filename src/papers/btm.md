@@ -1,7 +1,7 @@
 ---
 title: "Beckmann Transport Models: From Autonomous Flows to One-Step Maps"
 date: Jul 2026
-authors: ["Florentin Coeurdoux", "Peter Potaptchik", "Yilun Du", "Michael Albergo", "Eric Vanden-Eijnden"]
+authors: ["Florentin Coeurdoux", "Yuyuan Chen", "Sophia Tang", "Peter Potaptchik", "Yilun Du", "Michael Albergo", "Eric Vanden-Eijnden"]
 image: btm.mp4
 link: https://arxiv.org/pdf/2608.01692
 ---
